@@ -1,0 +1,9 @@
+aiogram==3.6.0
+aiohttp
+openai
+beautifulsoup4
+feedparser
+requests
+colorama
+playwright
+lxml
